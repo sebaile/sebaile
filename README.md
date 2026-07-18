@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sebastián Pérez
+# Sebastián Andres Pérez Rivera
 
 ### Computer Engineer • Backend Developer • Cybersecurity
 
